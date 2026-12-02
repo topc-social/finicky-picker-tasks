@@ -94,3 +94,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 86 | 2026-11-12 | Kamal Khatwani (via Claude) | Work (99%) on #55: Release Profiley 1.12 with app rules | 792 | provisional | https://github.com/kamal0808/profiley/pull/34 |
 | 87 | 2026-11-14 | Kamal Khatwani | Idea (1%) for #56: Let Claude pick the profile so links skip the popup | 12 | provisional | https://github.com/topc-social/finicky-picker-tasks/issues/56 |
 | 88 | 2026-11-14 | Kamal Khatwani (via Claude) | Work (99%) on #56: Let Claude pick the profile so links skip the popup | 1,188 | provisional | https://github.com/kamal0808/profiley/pull/35 |
+| 89 | 2026-12-03 | Kamal Khatwani | Idea (1%) for #60: Profiley landing page that says the problem, who it's for, and shows real proof | 135 | provisional | https://github.com/kamal0808/profiley/pull/37 |
+| 90 | 2026-12-03 | Kamal Khatwani | Work (99%) on #60: Profiley landing page that says the problem, who it's for, and shows real proof | 13,365 | provisional | https://github.com/kamal0808/profiley/pull/37 |
