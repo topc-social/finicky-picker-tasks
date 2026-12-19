@@ -98,3 +98,5 @@ Units: 1 Neki = 1 rupee of work at today's market price, priced from TOPC's rate
 | 90 | 2026-12-03 | Kamal Khatwani | Work (99%) on #60: Profiley landing page that says the problem, who it's for, and shows real proof | 13,365 | provisional | https://github.com/kamal0808/profiley/pull/37 |
 | 91 | 2026-12-05 | Kamal Khatwani | Idea (1%) for #57: Unsaved links open in a default profile, Shift-click still asks | 8 | provisional | https://github.com/kamal0808/profiley/pull/36 |
 | 92 | 2026-12-05 | Kamal Khatwani | Work (99%) on #57: Unsaved links open in a default profile, Shift-click still asks | 792 | provisional | https://github.com/kamal0808/profiley/pull/36 |
+| 93 | 2026-12-20 | Kamal Khatwani | Idea (1%) for #61: Open a link without raising every browser window | 8 | provisional | https://github.com/topc-social/finicky-picker-tasks/issues/61 |
+| 94 | 2026-12-20 | Kamal Khatwani (via Claude) | Work (99%) on #61: Open a link without raising every browser window | 792 | provisional | https://github.com/kamal0808/profiley/pull/39 |
